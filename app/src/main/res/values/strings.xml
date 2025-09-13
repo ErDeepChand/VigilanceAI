@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">VigilanceAI</string>
+    <string name="permission_required_title">Permission Required</string>
+    <string name="camera_permission_rationale">This app needs camera permission to detect suspicious behavior. Please grant the permission.</string>
+    <string name="grant_permission_button">Grant Permission</string>
+    <string name="cancel_button">Cancel</string>
+    <string name="login_title">Login</string>
+    <string name="email_label">Email</string>
+    <string name="password_label">Password</string>
+    <string name="login_button">Login</string>
+    <string name="signup_link">Don\'t have an account? Sign Up</string>
+    <string name="signup_title">Sign Up</string>
+    <string name="register_button">Register</string>
+    <string name="back_to_login_link">Back to Login</string>
+</resources>
